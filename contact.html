@@ -1,0 +1,152 @@
+<!-- === START: 5. SAKSHAM (Pastry Chef) === -->
+
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Order or contact The Wooden Cup."><title>Order & Contact | The Wooden Cup</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><nav class="nav container" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="The Wooden Cup home"><span class="brand-logo"><img src="images/coffee-cup.png" alt="The Wooden Cup"></span>
+  <span class="brand-text">
+    <span class="letter">T</span>
+    <span class="letter">H</span>
+    <span class="letter">E</span>
+    <span class="letter"> </span>
+    <span class="letter">W</span>
+    <span class="letter">O</span>
+    <span class="letter">O</span>
+    <span class="letter">D</span>
+    <span class="letter">E</span>
+    <span class="letter">N</span>
+    <span class="letter"> </span>
+    <span class="letter">C</span>
+    <span class="letter">U</span>
+    <span class="letter">P</span>
+  </span>
+  <span class="brand-underline"></span></a><button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">Menu</button><ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">Our story</a></li><li><a class="active" aria-current="page" href="contact.html">Order & contact</a></li></ul></nav></header>
+
+
+  <main id="main-content"><section class="page-heading contact-page-heading">
+  <div class="container contact-hero">
+
+    <div class="contact-hero-copy">
+      <p class="eyebrow">WE SAVED YOU A SPOT</p>
+
+      <h1>
+        Your next good cup<br>
+        starts here.
+      </h1>
+
+      <p>
+        Pre-order something comforting for launch week,
+        ask us a question, or simply say hello.
+      </p>
+    </div>
+
+    <div class="contact-hero-note">
+      <p class="hero-note-kicker">OPENING SOON</p>
+
+      <h2>UPES Bidholi<br>Campus</h2>
+
+      <span class="hero-note-line"></span>
+
+      <p>Coffee • Food • Good company</p>
+    </div>
+
+  </div>
+</section>
+<section class="section container contact-layout"><aside class="contact-details"><h2>Find us at UPES</h2><p><strong>Opening soon</strong><br>UPES Bidholi Campus<br>Dehradun Uttrakhand</p><p><strong>Hours after launch</strong><br>Mon–Fri: 8am–7pm<br>Sat–Sun: 9am–6pm</p><p><a class="text-link" href="menu.html"> the menu</a></p><div class="review-card">
+  <p class="review-label">A LITTLE LOVE</p>
+
+  <p class="review-stars" aria-label="Five stars">★★★★★</p>
+
+  <blockquote>
+    “Good coffee is worth slowing down for.”
+  </blockquote>
+
+  <p class="review-author">— The Wooden Cup</p>
+</div></aside>
+
+<!-- === END: 5. SAKSHAM === -->
+
+
+<!-- === START: 6. RUDRANSH SINGH (Coffee Lead) === -->
+
+<form id="order-form" class="order-form" novalidate>
+  <p class="form-kicker">YOUR ORDER, YOUR WAY</p>
+  <h2>What are you craving?</h2>
+  <p class="form-intro">
+    Leave your details and we’ll make sure your cup is ready for you.
+  </p>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="name">Your name <span aria-hidden="true">*</span></label>
+      <input id="name" name="name" type="text" autocomplete="name"
+             placeholder="How should we call you?" required>
+      <small class="error" id="name-error"></small>
+    </div>
+
+    <div class="field">
+      <label for="phone">Mobile number <span aria-hidden="true">*</span></label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel"
+             inputmode="tel" placeholder="Your contact number" required>
+      <small class="error" id="phone-error"></small>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="email">Email for a reply <span aria-hidden="true">*</span></label>
+    <input id="email" name="email" type="email" autocomplete="email"
+           placeholder="you@example.com" required>
+    <small class="error" id="email-error"></small>
+  </div>
+
+  <div class="field">
+    <label for="order-item">What can we make for you? <span aria-hidden="true">*</span></label>
+    <select id="order-item" name="order-item" required>
+      <option value="">Pick a favourite</option>
+      <option>Wooden Cup espresso</option>
+      <option>Flat white</option>
+      <option>Filter coffee</option>
+      <option>Masala chai</option>
+      <option>Cappuccino</option>
+      <option>Caramel latte</option>
+      <option>Cold brew</option>
+      <option>Iced latte</option>
+      <option>Hibiscus cooler</option>
+      <option>Something from the food menu</option>
+      <option>I have a question</option>
+    </select>
+    <small class="error" id="order-item-error"></small>
+  </div>
+
+  <div class="field">
+    <label for="requests">Make it yours <span class="optional">(optional)</span></label>
+    <textarea id="requests" name="requests" rows="5" maxlength="500"
+      placeholder="Milk preference, dietary needs, pickup time, or a note for us."></textarea>
+  </div>
+
+  <button class="button" type="submit">Send to the café <span aria-hidden="true">→</span></button>
+  <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+</form></section></main><footer class="site-footer"><div class="container"><a class="brand footer-brand" href="index.html">THE WOODEN CUP</a><p>Opening soon. Save us a seat in your week.</p><p class="fine-print">© <span class="year"></span> The Wooden Cup</p></div></footer>
+
+/*SMOOTH PAGE TRANSITION*/
+
+<script>
+  // Fade out effect when clicking navigation links
+  document.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      // Only apply fade effect to internal links (not external)
+      if (this.href && !this.href.includes('http') && this.target !== '_blank') {
+        e.preventDefault();
+        document.body.classList.add('fade-out');
+        
+        setTimeout(() => {
+          window.location.href = this.href;
+        }, 200); // Wait for fade-out animation to finish
+      }
+    });
+  });
+</script>
+</body></html>
+
+
+<!-- === END: 6. RUDRANSH SINGH === -->

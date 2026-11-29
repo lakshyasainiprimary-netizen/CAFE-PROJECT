@@ -1,0 +1,98 @@
+<!-- === START: 1. LAKSHYA SAINI (Founder & Kitchen Lead) === -->
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Wooden Cup — a neighborhood cafe opening soon.">
+  <title>The Wooden Cup | Cafe & Coffee</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="The Wooden Cup home"><span class="brand-logo"><img src="images/coffee-cup.png" alt="The Wooden Cup"></span>   
+       <span class="brand-text">
+    <span class="letter">T</span>
+    <span class="letter">H</span>
+    <span class="letter">E</span>
+    <span class="letter"> </span>
+    <span class="letter">W</span>
+    <span class="letter">O</span>
+    <span class="letter">O</span>
+    <span class="letter">D</span>
+    <span class="letter">E</span>
+    <span class="letter">N</span>
+    <span class="letter"> </span>
+    <span class="letter">C</span>
+    <span class="letter">U</span>
+    <span class="letter">P</span>
+  </span>
+  <span class="brand-underline"></span>
+</a>
+        
+        </a>
+      
+      
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a class="active" aria-current="page" href="index.html">HOME</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="about.html">OUR STORY</a></li>
+        <li><a href="contact.html">ORDER & CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Opening in your neighbourhood</p>
+        <h1>Where campus life takes a break</h1>
+        <p class="hero-copy">The Wooden Cup is your new corner table for carefully brewed coffee, warm food, and the conversations that linger</p>
+        <div class="hero-actions"><a class="button" href="menu.html">See the menu</a><a class="text-link" href="about.html">Meet the people behind it</a></div>
+      </div>
+    </section>
+    <section class="campaign" aria-label="Launch offer">
+      <div class="container campaign-inner"><p><strong>Launch week:</strong> Bring a friend, and the second house coffee is on us.</p><a href="contact.html">Claim your table <span aria-hidden="true">→</span></a></div>
+    </section>
+    <section class="intro section container">
+      <div><p class="eyebrow">Good things take time</p><h2>Made for unhurried mornings and bright afternoons</h2></div>
+      <p>We grind to order, bake in small batches, and leave space for everyone at the table. Come for your usual, discover a new favourite, or simply take five</p>
+    </section>
+    <section class="highlights section">
+      <div class="container cards">
+        <article class="coffee-card"><span class="card-number">01</span><h3>Thoughtful coffee</h3><p>Espresso, filter, and cold brews made with care and clear tasting notes</p></article>
+        <article class="food-card"><span class="card-number">02</span><h3>Easy food</h3><p>Comforting toasties, all-day bowls, and something sweet for the walk home</p></article>
+        <article class="corner-card"><span class="card-number">03</span><h3>Your corner</h3><p>A wooden table, a good playlist, and a welcome that feels familiar</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><a class="brand footer-brand" href="index.html">THE WOODEN CUP</a><p>Opening soon. Save us a seat in your week.</p><p class="fine-print">© <span class="year"></span> The Wooden Cup</p></div></footer>
+/*SMOOTH PAGE TRANSITION*/
+
+<script>
+  // Fade out effect when clicking navigation links
+  document.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      // Only apply fade effect to internal links (not external)
+      if (this.href && !this.href.includes('http') && this.target !== '_blank') {
+        e.preventDefault();
+        document.body.classList.add('fade-out');
+        
+        setTimeout(() => {
+          window.location.href = this.href;
+        }, 200); // Wait for fade-out animation to finish
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
+
+
+<!-- === END: 1. LAKSHYA SAINI === -->
